@@ -13,7 +13,7 @@ GTA 5 Enhanced için Türkçe yamayı tek tıkla açıp kapatan Windows bat scri
 
 ## Kurulum ve Kullanım
 
-1. [Releases](../../releases) sayfasından veya depodan `gta5_turkce_yama.bat` dosyasını indirin.
+1. [Releases](../../releases) sayfasından veya depodan `gta5_yama-gecis.bat` dosyasını indirin.
 2. Çalıştırın ve ekrandaki adımları izleyin:
    - Yama kurulu mu? (değilse otomatik indirilir)
    - GTA 5 Enhanced oyun klasörü
